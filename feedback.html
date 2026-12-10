@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback - Explore India Travel &amp; Tourism</title>
+</head>
+<body bgcolor="#f4f8fb" text="#1b2631" link="#0b5394" vlink="#5b2c6f">
+
+  <header>
+    <table width="100%" bgcolor="#0b3c5d" cellpadding="20" cellspacing="0" border="0">
+      <tr>
+        <td align="center">
+          <font color="#ffffff" size="6"><b>Traveler Feedback</b></font><br>
+          <font color="#d9eaf7" size="3">Share Your Travel Experience &amp; Help Us Improve Our Guides</font>
+        </td>
+      </tr>
+    </table>
+
+    <nav>
+      <table width="100%" bgcolor="#1d5b79" cellpadding="10" cellspacing="0" border="0">
+        <tr>
+          <td align="center">
+            <table cellpadding="6" cellspacing="6" border="0">
+              <tr>
+                <td>
+                  <form action="index.html" method="get">
+                    <button type="submit">Home</button>
+                  </form>
+                </td>
+                <td>
+                  <form action="ladakh.html" method="get" target="_blank">
+                    <button type="submit">Ladakh</button>
+                  </form>
+                </td>
+                <td>
+                  <form action="goa.html" method="get" target="_blank">
+                    <button type="submit">Goa</button>
+                  </form>
+                </td>
+                <td>
+                  <form action="mumbai.html" method="get" target="_blank">
+                    <button type="submit">Mumbai</button>
+                  </form>
+                </td>
+                <td>
+                  <form action="tajmahal.html" method="get" target="_blank">
+                    <button type="submit">Taj Mahal</button>
+                  </form>
+                </td>
+                <td>
+                  <form action="feedback.html" method="get">
+                    <button type="submit" disabled>Feedback</button>
+                  </form>
+                </td>
+                <td>
+                  <form action="contact.html" method="get">
+                    <button type="submit">Contact</button>
+                  </form>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </nav>
+  </header>
+
+  <br>
+
+  <main>
+    <table width="80%" align="center" cellpadding="20" cellspacing="0" border="0" bgcolor="#ffffff">
+      <tr>
+        <td>
+          <h1 align="center">We Value Your Feedback</h1>
+          <p align="center">
+            Tell us about your favorite destination or suggest improvements to our Travel &amp; Tourism guide.
+          </p>
+
+          <form action="feedback.html#submitted" method="get">
+            <fieldset>
+              <legend><b>Your Details &amp; Rating</b></legend>
+
+              <table width="100%" cellpadding="8" cellspacing="4" border="0">
+                <tr>
+                  <td width="30%"><label for="fullname"><b>Full Name:</b></label></td>
+                  <td><input type="text" id="fullname" name="fullname" size="40" placeholder="Enter your full name" required></td>
+                </tr>
+                <tr>
+                  <td><label for="email"><b>Email Address:</b></label></td>
+                  <td><input type="email" id="email" name="email" size="40" placeholder="you@example.com" required></td>
+                </tr>
+                <tr>
+                  <td><label for="destination"><b>Destination Visited:</b></label></td>
+                  <td>
+                    <select id="destination" name="destination">
+                      <option value="ladakh">Ladakh</option>
+                      <option value="goa">Goa</option>
+                      <option value="mumbai">Mumbai</option>
+                      <option value="tajmahal">Taj Mahal</option>
+                      <option value="multiple">Multiple Destinations</option>
+                    </select>
+                  </td>
+                </tr>
+                <tr>
+                  <td><b>Overall Website Rating:</b></td>
+                  <td>
+                    <input type="radio" id="rate5" name="rating" value="5" checked> <label for="rate5">5 - Excellent</label><br>
+                    <input type="radio" id="rate4" name="rating" value="4"> <label for="rate4">4 - Very Good</label><br>
+                    <input type="radio" id="rate3" name="rating" value="3"> <label for="rate3">3 - Good</label><br>
+                    <input type="radio" id="rate2" name="rating" value="2"> <label for="rate2">2 - Fair</label><br>
+                    <input type="radio" id="rate1" name="rating" value="1"> <label for="rate1">1 - Needs Improvement</label>
+                  </td>
+                </tr>
+                <tr>
+                  <td><b>What did you like most?</b></td>
+                  <td>
+                    <input type="checkbox" id="like_info" name="liked" value="information"> <label for="like_info">Destination Information</label><br>
+                    <input type="checkbox" id="like_itinerary" name="liked" value="itinerary"> <label for="like_itinerary">Suggested Itineraries</label><br>
+                    <input type="checkbox" id="like_nav" name="liked" value="navigation"> <label for="like_nav">Easy Navigation</label>
+                  </td>
+                </tr>
+                <tr>
+                  <td valign="top"><label for="comments"><b>Your Comments / Suggestions:</b></label></td>
+                  <td>
+                    <textarea id="comments" name="comments" rows="5" cols="45" placeholder="Write your feedback here..." required></textarea>
+                  </td>
+                </tr>
+                <tr>
+                  <td></td>
+                  <td>
+                    <button type="submit">Submit Feedback</button>
+                    <button type="reset">Clear Form</button>
+                  </td>
+                </tr>
+              </table>
+            </fieldset>
+          </form>
+
+          <br>
+
+          <section id="submitted">
+            <details>
+              <summary><b>Submission Note</b></summary>
+              <p>
+                Thank you for taking the time to share your feedback! Because this website is built with pure HTML only,
+                submitting the form appends your feedback parameters to the page URL without sending data to a server.
+              </p>
+            </details>
+          </section>
+        </td>
+      </tr>
+    </table>
+  </main>
+
+  <br>
+
+  <footer>
+    <table width="100%" bgcolor="#0b3c5d" cellpadding="15" cellspacing="0" border="0">
+      <tr>
+        <td align="center">
+          <table cellpadding="6" cellspacing="6" border="0">
+            <tr>
+              <td>
+                <form action="index.html" method="get">
+                  <button type="submit">Back to Home</button>
+                </form>
+              </td>
+              <td>
+                <form action="feedback.html" method="get">
+                  <button type="submit">Feedback</button>
+                </form>
+              </td>
+              <td>
+                <form action="contact.html" method="get">
+                  <button type="submit">Contact</button>
+                </form>
+              </td>
+            </tr>
+          </table>
+          <br>
+          <font color="#d9eaf7" size="2">&copy; 2026 Explore India Travel &amp; Tourism. Built with Pure HTML.</font>
+        </td>
+      </tr>
+    </table>
+  </footer>
+
+</body>
+</html>
